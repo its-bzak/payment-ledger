@@ -5,3 +5,11 @@ CLAUDE.local.md
 # Secrets
 .env
 !.env.example
+
+# Build artifacts
+*.exe
+main
+/bin
+tmp/
+vendor/
+*.log
