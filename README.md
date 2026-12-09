@@ -2,7 +2,7 @@
 
 A Go service I'm building to be the system of record for a fictional payments platform. It will move money between accounts and never create or lose a cent. The goal is a ledger that stays correct under retries, crashes and load, and proves it with tests, SLOs and reconciliation.
 
-**Status:** Week 1: Writing the design doc, no ledger code yet.
+**Status:** ~~~
 
 ## Build process
 
