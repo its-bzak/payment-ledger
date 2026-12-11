@@ -3,20 +3,14 @@ package main
 import (
 	"log"
 	"net/http"
+
+	"github.com/its-bzak/payment-ledger/internal/ledger"
 )
 
 func main() {
-
-	// /healthz endpoint for health checks
-
-	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
-		w.WriteHeader(http.StatusOK)
-		w.Write([]byte("Status: OK (200)\n"))
-	})
-
+	mux := ledger.Routes()
 	log.Println("Starting server on :8080")
-	if err := http.ListenAndServe(":8080", nil); err != nil {
+	if err := http.ListenAndServe(":8080", mux); err != nil {
 		log.Fatalf("Server failed to start: %v", err)
 	}
-
 }
